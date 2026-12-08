@@ -1,0 +1,49 @@
+TASK 2 – SAMPLE EMAIL EVIDENCE 01
+Sample: Fake Fax Notification
+Source repository: https://github.com/autinerd/phishing-mail-examples
+Source folder: new-fax-message/example1
+Source file: message.eml
+
+NOTE
+This is an evidence extract from the educational sample email, not a claim that the email was independently collected. The source repository states that names of people and organizations are changed for privacy. Placeholder domains must not be treated as real threat infrastructure.
+
+RAW EMAIL DETAILS (selected fields)
+From: WirelessReceived WirelessReceivedWirelessReceived
+ WirelessReceivedWirelessReceived WirelessReceivedWirelessReceived
+ WirelessReceived <attack@attacker.example.com>
+Subject: Monday, March 7 2022
+Date: Mon, 7 Mar 2022 17:43:57 +0000
+To: Undisclosed recipients:;
+Return-Path: attack@attacker.example.com
+
+MESSAGE CONTENT (selected text)
+SharePoint
+
+You have a new fax! Click the attachment to view.
+
+Print & Preview Here
+Link destination in the supplied HTML:
+https://attacker.example.com/
+
+Fax Details
+Date Received: 2022-03-07 08:35:14 CDT
+Type: Attached in pdf
+Number of Pages: 3
+File Size: 18.5MB
+
+Thank you for choosing MetroFax!
+Sincerely,
+The MetroFax Team
+
+The message also contains MetroFax promotional links and an NHSmail confidentiality footer.
+
+ANALYSIS NOTES
+- Unexpected fax/document notification.
+- Generic preview call-to-action.
+- Unusual repeated sender display name.
+- Mixed SharePoint, MetroFax, and NHSmail branding.
+- Undisclosed recipients.
+- Classified as Phishing for this educational assessment.
+
+SAFETY / LIMITATION
+The destination uses attacker.example.com, a placeholder domain in the sanitized sample. The link was not opened. The sample does not establish the destination's actual behavior. No usable SPF, DKIM, or DMARC results were present in the supplied message.
